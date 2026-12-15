@@ -23,3 +23,4 @@ jobs:
           path: |
             artifacts/JetPane-portable.zip
             artifacts/SHA256SUMS.txt
+          retention-days: 1
